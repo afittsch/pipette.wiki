@@ -3,5 +3,4 @@ Inkjet printers are known to produce droplets between several and 2-300 picolite
 We are measuring the size of the droplets with two methods:
 
 1. Measuring the weight of droplets.
-2. Measuring the amount of printed standard solution with TXRF (Total Reflection Xray Fluorescence).
-
+2. Determining the amount of printed standard solution using TXRF (Total Reflection Xray Fluorescence).
